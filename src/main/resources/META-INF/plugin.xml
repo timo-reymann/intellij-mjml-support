@@ -44,6 +44,8 @@
             <li>5.8.0
                 <ul>
                     <li>Update bundled MJML v5 to v5.4.0(<a href="https://github.com/timo-reymann/intellij-mjml-support/pull/386">#386</a>)</li>
+                    <li>Update bundled MRML (Rust renderer) to v6 (<a href="https://github.com/timo-reymann/intellij-mjml-support/pull/398">#398</a>)</li>
+                    <li><b>New maintainer wanted!</b> I am looking for one or more people to take over maintenance of this plugin. If you want to keep it alive, please <a href="https://github.com/timo-reymann/intellij-mjml-support/issues/new">get in touch</a></li>
                 </ul>
             </li>
             <li>5.7.0
