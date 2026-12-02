@@ -14,6 +14,13 @@ intellij-mjml-support
     MJML support for the IntelliJ Platform.
 </p>
 
+> [!IMPORTANT]
+> **New maintainer wanted!**
+>
+> I am looking for one or more people to take over maintenance of this plugin. If you use it and want to keep it
+> alive, please [open an issue](https://github.com/timo-reymann/intellij-mjml-support/issues/new) or reach out to me
+> directly.
+
 ## Features
 
 - Syntax highlighting

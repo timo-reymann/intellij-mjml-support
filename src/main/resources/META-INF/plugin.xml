@@ -719,6 +719,8 @@
 
         <notificationGroup displayType="NONE"
                            id="MJML Support"/>
+        <notificationGroup displayType="STICKY_BALLOON"
+                           id="MJML Support Announcements"/>
 
         <fileType name="JSON"
                   language="JSON"
@@ -727,6 +729,7 @@
         <createFromTemplateHandler implementation="de.timo_reymann.mjml_support.actions.MjmlCreateFromTemplateHandler"/>
 
         <postStartupActivity implementation="de.timo_reymann.mjml_support.editor.rendering.MjmlPreviewStartupActivity"/>
+        <postStartupActivity implementation="de.timo_reymann.mjml_support.notification.MaintainerWantedStartupActivity"/>
 
         <projectConfigurable id="de.timo_reymann.mjml_support.settings.MjmlSettingsConfigurable"
                              parentId="language"
