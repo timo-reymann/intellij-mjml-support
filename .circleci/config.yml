@@ -2,7 +2,7 @@ version: '2.1'
 
 orbs:
   github-cli: circleci/github-cli@3.0.1
-  node: circleci/node@7.2.1
+  node: circleci/node@7.3.0
   rust: circleci/rust@2.0.0
 
 executors:
