@@ -14,9 +14,7 @@ intellij-mjml-support
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_intellij-mjml-support&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=timo-reymann_intellij-mjml-support)
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_intellij-mjml-support&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_intellij-mjml-support)
 
-<p align="center">
 MJML support for the IntelliJ Platform.
-</p>
 
 > [!IMPORTANT]
 > **New maintainer wanted!**
