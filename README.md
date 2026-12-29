@@ -1,5 +1,6 @@
 intellij-mjml-support
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![CircleCI](https://circleci.com/gh/timo-reymann/intellij-mjml-support.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/intellij-mjml-support)
 [![Version](https://img.shields.io/jetbrains/plugin/v/16418-mjml-support)](https://plugins.jetbrains.com/plugin/16418-mjml-support/versions)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/16418-mjml-support)](https://plugins.jetbrains.com/plugin/16418-mjml-support)
@@ -21,19 +22,17 @@ intellij-mjml-support
 > alive, please [open an issue](https://github.com/timo-reymann/intellij-mjml-support/issues/new) or reach out to me
 > directly.
 
-## Features
+## Background
 
-- Syntax highlighting
-- Inspections for your MJML code
-- Powerful Live-Preview and tooling
-- Autocompletion for color codes, tags, attributes etc.
-- Support for custom MJML components
+I wanted MJML Support for my beloved JetBrains IDEs.
 
-## Requirements
+## Install
+
+### Requirements
 
 - IDEA-based IDE compatible with the plugin
 
-## Installation
+
 
 1. Press (Ctrl+Alt+S/⌘/) to open the IDE settings and select Plugins.
 2. Search for `MJML Support` in the Marketplace and click Install.
@@ -51,21 +50,13 @@ The versioning used there is not based on semantic versioning, but rather: `YYYY
 - MJML files are automatically picked, you can also find some
   screenshots in the marketplace.
 
-## Motivation
+## Features
 
-I wanted MJML Support for my beloved JetBrains IDEs.
-
-## Contributing
-
-I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
-
-- Reporting a bug
-- Discussing the current state of the configuration
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
-
-To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+- Syntax highlighting
+- Inspections for your MJML code
+- Powerful Live-Preview and tooling
+- Autocompletion for color codes, tags, attributes etc.
+- Support for custom MJML components
 
 ## Documentation
 
@@ -128,3 +119,18 @@ you an idea why implementations are as they are.
 ```shell
 ./gradlew buildPlugin
 ```
+
+## Contributing
+
+I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
+
+- Reporting a bug
+- Discussing the current state of the configuration
+- Submitting a fix
+- Proposing new features
+- Becoming a maintainer
+
+To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
