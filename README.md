@@ -1,5 +1,10 @@
 intellij-mjml-support
 ===
+
+<p align="center">
+	<img width="800" src="./.github/images/feature_gallery.gif">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![CircleCI](https://circleci.com/gh/timo-reymann/intellij-mjml-support.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/intellij-mjml-support)
 [![Version](https://img.shields.io/jetbrains/plugin/v/16418-mjml-support)](https://plugins.jetbrains.com/plugin/16418-mjml-support/versions)
@@ -10,9 +15,7 @@ intellij-mjml-support
 [![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_intellij-mjml-support&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_intellij-mjml-support)
 
 <p align="center">
-	<img width="800" src="./.github/images/feature_gallery.gif">
-	<br />
-    MJML support for the IntelliJ Platform.
+MJML support for the IntelliJ Platform.
 </p>
 
 > [!IMPORTANT]
@@ -21,6 +24,7 @@ intellij-mjml-support
 > I am looking for one or more people to take over maintenance of this plugin. If you use it and want to keep it
 > alive, please [open an issue](https://github.com/timo-reymann/intellij-mjml-support/issues/new) or reach out to me
 > directly.
+
 
 ## Background
 
